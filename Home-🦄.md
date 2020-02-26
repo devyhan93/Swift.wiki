@@ -4,3 +4,7 @@
 
 ## 참고문헌
 * [스위프트 문법](swift_syntex)
+
+## 같이보기
+* [Xcode](Xcode_info)
+* [Objective-C](ObjectiveC_info)
