@@ -7,7 +7,7 @@ let과 var는 선언하는 방식은 같지만 let은 상수(Constant)이므로 
 ## 1~10까지 출력하는 코드
 ```swift
 //Swift 2.2 까지
-for (var I=1;i<=10;i++) {
+for (var i=1;i<=10;i++) {
  print(i)
 }
 //Swift 3.0 이후
