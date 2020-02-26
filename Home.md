@@ -26,7 +26,7 @@ true && true = true
 false && true = false
 false && false = false
 ```
-#### ||연산자
+#### || 연산자
 ```
 true || false = true
 true || true = true
