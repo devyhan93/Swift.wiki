@@ -33,12 +33,28 @@ print("안녕하세요, 저는 \(age)살 입니다.")
 상수를 선언하는 키워드는 let이고 상수를 선언하는 방법은, `let 이름: 타입 = 값` 이다
 ```
 let constant: String = "차후에 변경이 불가능한 상수 let"
-~~constant = "값을 변경합니다."~~🙅‍♂️
+constant = "값을 변경합니다." // 🙅‍♂️
+```
+상수를 선언 후에 나중에 값을 할당할 경우 처음 한번만 값을 할당 할 수 있다
+```
+let sum: Int
+let inputA: Int = 100
+let inputB: Int = 200
+
+sum = inputA + inputB
+sum = 1 // 🙅‍♂️
 ```
 ### 1.2.2.변수(variable)
 변수를 선언하는 키워드는 var이고 변수를 선언하는 방법은, `var 이름: 타입 = 값` 이다
 ```
 var variable: String = "차후에 변경이 가능한 변후 var"
-variable = "값을 변경합니다"🙆‍♂️
+variable = "값을 변경합니다" // 🙆‍♂️
+```
+변수도 이름과 타입을 지정해두고 차후에 할당하는것이 가능하다
+```
+var nickName: String
+
+nickName = "조요한"
+nickName = "윤효정" // 🙆‍♂️
 ```
 
