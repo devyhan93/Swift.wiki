@@ -1,5 +1,5 @@
 # 1.스위프트(Swift) 문법
-함수형 프로그래밍 페러다임
+~~목차~~
 
 ## 1.1.네이밍 룰(Naming Rule)/콘솔로그(Console Log)/문자열 보간법(String interpolation)
 ### 1.1.1.네이밍 룰(Naming Rule)
@@ -12,6 +12,7 @@ someVariableName
 erson, Point, Week
 ```
 Swift는 대소문자를 구분한다
+Swift는 띄어쓰기에 민감하다
 
 ### 1.1.2.콘솔로그(Console Log)
 스위프트에서 콘솔로그를 남기기 위한 방법은 print()와 dump()라는 함수를 제공
