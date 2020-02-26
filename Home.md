@@ -12,6 +12,8 @@ erson, Point, Week
 Swift는 대소문자를 구분한다
 
 ## 1.2.콘솔로그(Console Log)
-스위프트에서 콘솔로그를 남기기 위한 방법은 print와 dump라는 함수를 제공
-* print는 단순이 문자열을 출력하는 함수
-* dump는 인스턴스의 자세한 요소(description property)까지 출력
+스위프트에서 콘솔로그를 남기기 위한 방법은 print()와 dump()라는 함수를 제공
+* print()는 단순이 문자열을 출력하는 함수
+* dump()는 인스턴스의 자세한 요소(description property)까지 출력
+
+## 1.3.문자열 보간법(String interpolation)
