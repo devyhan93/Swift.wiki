@@ -1,10 +1,10 @@
 # Swift
 
-네이밍 룰 
-Lower Camel Case : function, method, variable, constant
+## 1.1.네이밍 룰 
+* Lower Camel Case : function, method, variable, constant<br/>
 ex) some variableName
 
-Upper Camel Case : type(class, struct, enum, extension ...
+* Upper Camel Case : type(class, struct, enum, extension ...<br/>
 ex) Person, Point, Week
 
-Swift는 대소문자를 구분한다
+* Swift는 대소문자를 구분한다
