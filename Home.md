@@ -1,9 +1,12 @@
-# [스위프트(Swift)](Swift)
+# 1.스위프트(Swift)
 
-* Lower Camel Case : function, method, variable, constant<br/>
-ex) some variableName
-
-* Upper Camel Case : type(class, struct, enum, extension ...<br/>
-ex) Person, Point, Week
-
-* Swift는 대소문자를 구분한다
+## 1.1.네이밍 룰(Naming Rule)
+함수(function), 메서드(method), 변수(variable), 상수(constant)는 소문자로 시작하는 낙타표기법(Camel case)인 Lower Camel Case를사용한다
+```
+someVariableName
+```
+클래스(class), 구조체(struct), 열거형(enum), 익스텐션과(extension) 같은 타입(type)은 대문자로 시작하는 낙타표기법(Camel case)인 Upper Camel Case를 사용한다
+```
+erson, Point, Week
+```
+Swift는 대소문자를 구분한다
