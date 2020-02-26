@@ -1,6 +1,7 @@
-# 1.스위프트(Swift)
+# 1.스위프트(Swift) 문법
 
-## 1.1.네이밍 룰(Naming Rule)
+## 1.1.네이밍 룰(Naming Rule)/콘솔로그(Console Log)/문자열 보간법(String interpolation)
+### 1.1.1.네이밍 룰(Naming Rule)
 함수(function), 메서드(method), 변수(variable), 상수(constant)는 소문자로 시작하는 낙타표기법(Camel case)인 Lower Camel Case를사용한다
 ```
 someVariableName
@@ -11,15 +12,16 @@ erson, Point, Week
 ```
 Swift는 대소문자를 구분한다
 
-## 1.2.콘솔로그(Console Log)
+## 1.1.2.콘솔로그(Console Log)
 스위프트에서 콘솔로그를 남기기 위한 방법은 print()와 dump()라는 함수를 제공
 * print()는 단순이 문자열을 출력하는 함수
 * dump()는 인스턴스의 자세한 요소(description property)까지 출력
 
-## 1.3.문자열 보간법(String interpolation)
-프로그램 실행 중 문자열 내에 변수 또는 상수의 실질적인 값을 표현하기 위해 사용 \와 ()의 사이에 값을 넣어주게 되면 문자열에서 자동으로 치환이 되어 나타나게 된다
+## 1.1.3.문자열 보간법(String interpolation)
+프로그램 실행 중 문자열 내에 변수 또는 상수의 실질적인 값을 표현하기 위해 사용 \()의 괄호사이에 값을 넣어주게 되면 문자열에서 자동으로 치환이 되어 나타나게 된다
 ```
 let age: Int = 10
+
 print("안녕하세요, 저는 \(age)살 입니다.")
 // 안녕하세요, 저는 10살 입니다.
 ``` 
