@@ -21,17 +21,17 @@ for i in 1..<=10 {
 &&연산자는 두 항이 모두 참이어야 참, || 연산자는 둘 중 하나면 참이라고들 설명합니다. 따라서 각 연산자마다 항의 참/거짓 여부에 따라 나올 수 있는 결과의 경우는 4가지씩 있다.
 #### && 연산자
 ```
-true && false = false
-true && true = true
-false && true = false
-false && false = false
+1. true && false = false
+2. true && true = true
+3. false && true = false
+4. false && false = false
 ```
 #### || 연산자
 ```
-true || false = true
-true || true = true
-false || true = true
-false || false = false
+1. true || false = true
+2. true || true = true
+3. false || true = true
+4. false || false = false
 ```
 
 ## 참고문헌
