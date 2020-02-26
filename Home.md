@@ -15,7 +15,7 @@ for i in 1..<=10 {
  print(i)
 }
 ```
-## 타입추론(Type Reasoning)
+## 타입추론(Type Inference)
 ## AND(&&)와 OR(||)로 나올 수 있는 4가지 경우의 수
 
 ## 참고문헌
