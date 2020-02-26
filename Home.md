@@ -5,6 +5,16 @@
 ## var와 let의 차이
 let과 var는 선언하는 방식은 같지만 let은 상수(Constant)이므로 값을 변경할 수 없고, var는 변수(Variable)이므로 값을 변경할 수 있다 자세한 내용은 [여기](swift_syntex#12상수와-변수)에서 확인할 수 있다.
 ## 1~10까지 출력하는 코드
+```
+//Swift 2.2 까지
+for (var I=1;i<=10;i++) {
+ print(i)
+}
+//Swift 3.0 이후
+for i in 1..<=10 {
+ print(i)
+}
+```
 ## 타입추론(Type Reasoning)
 ## AND(&&)와 OR(||)로 나올 수 있는 4가지 경우의 수
 
