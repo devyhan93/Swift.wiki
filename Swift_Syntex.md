@@ -7,7 +7,7 @@
 ```
 someVariableName
 ```
-클래스(class), 구조체(struct), 열거형(enum), 익스텐션과(extension) 같은 타입(type)은 대문자로 시작하는 낙타표기법(Camel case)인 Upper Camel Case를 사용한다
+클래스(class), 구조체(struct), 열거형(enum), 익스텐션과(extension) 같은 타입(type)은 대문자로 시작하는 🐫표기법(Camel case)인 Upper Camel Case를 사용한다
 ```
 erson, Point, Week
 ```
