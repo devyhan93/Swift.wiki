@@ -21,7 +21,7 @@ Swift는 띄어쓰기에 민감하다
 
 ### 1.1.3.문자열 보간법(String interpolation)
 프로그램 실행 중 문자열 내에 변수 또는 상수의 실질적인 값을 표현하기 위해 사용 \()의 괄호사이에 값을 넣어주게 되면 문자열에서 자동으로 치환이 되어 나타나게 된다
-```
+```swift
 let age: Int = 10
 
 print("안녕하세요, 저는 \(age)살 입니다.")
@@ -36,7 +36,7 @@ let constant: String = "차후에 변경이 불가능한 상수 let"
 constant = "값을 변경합니다." // 🙅‍♂️
 ```
 상수를 선언 후에 나중에 값을 할당할 경우 처음 한번만 값을 할당 할 수 있다
-```
+```swift
 let sum: Int
 let inputA: Int = 100
 let inputB: Int = 200
@@ -46,12 +46,12 @@ sum = 1 // 🙅‍♂️
 ```
 ### 1.2.2.변수(variable)
 변수를 선언하는 키워드는 var이고 변수를 선언하는 방법은, `var 이름: 타입 = 값` 이다
-```
+```swift
 var variable: String = "차후에 변경이 가능한 변후 var"
 variable = "값을 변경합니다" // 🙆‍♂️
 ```
 변수도 이름과 타입을 지정해두고 차후에 할당하는것이 가능하다
-```
+```swift
 var nickName: String
 
 nickName = "조요한"
