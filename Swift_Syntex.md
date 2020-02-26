@@ -3,7 +3,7 @@
 
 ## 1.1.네이밍 룰/콘솔로그/문자열 보간법
 ### 1.1.1.네이밍 룰(Naming Rule)
-함수(function), 메서드(method), 변수(variable), 상수(constant)는 소문자로 시작하는 낙타표기법(Camel case)인 Lower Camel Case를사용한다
+함수(function), 메서드(method), 변수(variable), 상수(constant)는 소문자로 시작하는 🐫표기법(Camel case)인 Lower Camel Case를사용한다
 ```
 someVariableName
 ```
