@@ -174,7 +174,7 @@ var integers: Array<Int> = Array<Int>()
 integers.append(1)
 integers.append(100)
 
-// Int 타입이 아니므로 Array에 추가할 수 없습니다
+// Int 타입이 아니므로 Array에 추가할 수 없다
 //integers.append(101.1)
 
 print(integers)	// [1, 100]
@@ -201,7 +201,7 @@ print(integers.count)
 // 3. 불변 Array: let을 사용하여 Array 선언
 let immutableArray = [1, 2, 3]
 
-// 수정이 불가능한 Array이므로 멤버를 추가하거나 삭제할 수 없습니다
+// 수정이 불가능한 Array이므로 멤버를 추가하거나 삭제할 수 없다
 //immutableArray.append(4)
 //immutableArray.removeAll()
 ```
