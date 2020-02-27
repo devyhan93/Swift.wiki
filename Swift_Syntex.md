@@ -152,3 +152,14 @@ var someAnyObject: AnyObject = SomeClass()
 someAny = nil         // 🙅‍♂️
 someAnyObject = nil   // 🙅‍♂️
 ```
+## 1.5.컬렉션 타입(Collection Types)
+여러 값들을 묶어서 표현할 수 있는 타입으로 `Array, Dictionary, Set`이 있다.
+### 1.5.1.Array
+* 멤버가 순서(인덱스)를 가진 리스트 형태의 컬렉션 타입
+* 여러가지 리터럴 문법을 활용할 수 있어 표현 방법이 다양하다.
+### 1.5.2.Dictionary
+* '키'와 '값'의 쌍으로 이루어진 컬렉션 타입
+* Array와 비슷하게 여러가지 리터럴 문법을 활용할 수 있어 표현 방법이 다양하다.
+### 1.5.3.Set
+* 중복되지 않는 멤버가 순서없이 존재하는 컬렉션
+* Array, Dictionary와 다르게 축약형이 존재하지 않음
