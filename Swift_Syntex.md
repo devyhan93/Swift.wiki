@@ -67,7 +67,24 @@ Swift의 기본 데이터 타입
 ```
 ### 1.3.1.불리언(Boolean)
 * true와 false만 가지는 타입
+* Bool 변수에 true나 false값이 아닌 0과 1도 Int형으로 구분
+```swift
+var someBool: Bool = true
+someBool = false
+// someBool = 0 // 컴파일 오류발생
+// someBool = 1 // 컴파일 오류발생
+```
+###1.3.2.정수형(Integer, Unsigned Integer)
+* Int : 정수 타입, 현재는 기본적으로 64비트 정수형
+* Unit : 양의 정수 타입, 현재는 기본적으로 64비트 양의 정수형
+```swift
+// Int
+var someInt: Int = -100
+// someInt = 100.1 // 컴파일 오류발생
 
-
-
+//UInt
+var someUInt: UInt = 100
+// someUInt = -100 // 컴파일 오류발생
+// someUInt = someInt // 컴파일 오류발생
+```
 
