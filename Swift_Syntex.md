@@ -99,3 +99,23 @@ var someDouble: Double = 3.14
 someDouble = 3
 // someDouble = someFloat // 컴파일 오류발생
 ```
+### 1.3.4.문자형(Character, String)
+* Character: 문자 타입, 유니코드 사용, 큰따옴표("")사용.
+* Stirng: 문자열 타입, 유니코드 사용, 큰따옴표("")사용.
+```swift
+// Character
+var someCharacter: Character = "🇰🇷"
+someCharacter = "😄"
+someCharacter = "가"
+someCharacter = "A"
+// someCharacter = "하하하" // 컴파일 오류발생
+print(someCharacter)
+
+// String
+var someString: String = "하하하 😄 "
+someString = someString + "웃으면 복이와요"
+print(someString)
+
+// someString = someCharacter // 컴파일 오류발생
+```
+
