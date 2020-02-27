@@ -118,4 +118,37 @@ print(someString)
 
 // someString = someCharacter // 🙅‍♂️
 ```
+## 1.4.Any, AnyObject, nil
+* 기본 데이터 타입은 아니지만, 데이터타입의 위치에서 특별한 역할을 하는 Any, AnyObject, nill
+### 1.4.1.Any
+* Swift의 모든 타입을 지칭하는 키워드
+```swift
+var someAny: Any = 100
+someAny = "어떤 타입도 수용 가능하다"
+someAny = 123.12
 
+// Any 타입에 Double 자료를 넣어두었더라도 Any는 Double 타입이 아니기 때문에 할당할 수 없다. 
+// 명시적으로 타입을 변환해 주어야 한다.
+let someDouble: Double = someAny  // 🙅‍♂️
+```
+### 1.4.2.AnyObject
+* 모든 클래스 타입을 지칭하는 프로토콜
+```swift
+class SomeClass {}
+var someAnyObject: AnyObject = SomeClass()
+
+// AnyObject는 클래스의 인스턴스만 수용 가능하기 때문에 클래스의 인스턴스가 아니면 할당할 수 없다.
+someAnyObject = 123.12    // 🙅‍♂️
+```
+### 1.4.3.nil
+* 없을을 의미하는 키워드
+* 다른 언어의 NULL, Null, null 등과 유사한 표현이다.
+```swift
+// someAny는 Any 타입이고, someAnyObject는 AnyObject 타입이기 때문에 nil을 할당할 수 없다.
+var someAny: Any = 100
+var someAnyObject: AnyObject = SomeClass()
+
+// nil을 다루는 방법은 옵셔널 파트에서..
+someAny = nil         // 🙅‍♂️
+someAnyObject = nil   // 🙅‍♂️
+```
