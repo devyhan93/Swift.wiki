@@ -57,4 +57,17 @@ var nickName: String
 nickName = "조요한"
 nickName = "윤효정" // 🙆‍♂️
 ```
+## 1.3.데이터 타입(Data Type)
+Swift의 기본 데이터 타입
+```
+* Boolean
+* Int, Unit
+* Float, Double
+* Character, String
+```
+### 1.3.1.불리언(Boolean)
+* true와 false만 가지는 타입
+
+
+
 
