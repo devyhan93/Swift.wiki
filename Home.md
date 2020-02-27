@@ -43,6 +43,7 @@ for i in 1..<=10 {
 * [스위프트 문법](swift_syntex)
 
 ## 같이보기
+* [Git](https://github.com/devyhan93/Git/wiki)
 * [MarkDown](https://github.com/devyhan93/Markdown#1마크다운markdown)
 * [Xcode](Xcode_info)
 * [Objective-C](ObjectiveC_info)
