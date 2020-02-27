@@ -74,7 +74,7 @@ someBool = false
 // someBool = 0 // 컴파일 오류발생
 // someBool = 1 // 컴파일 오류발생
 ```
-###1.3.2.정수형(Integer, Unsigned Integer)
+### 1.3.2.정수형(Integer, Unsigned Integer)
 * Int: 정수 타입, 64비트 정수형
 * Unit: 양의 정수 타입, 64비트 양의 정수형
 ```swift
@@ -87,7 +87,7 @@ var someUInt: UInt = 100
 // someUInt = -100 // 컴파일 오류발생
 // someUInt = someInt // 컴파일 오류발생
 ```
-###1.3.3.실수형(Float, Double)
+### 1.3.3.실수형(Float, Double)
 * Float: 실수 타입, 32비트 부동소수형
 * Double: 실수 타입, 64비트 부동소수형
 ```swift
