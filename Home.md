@@ -44,5 +44,6 @@ for i in 1..<=10 {
 * [Xcode](Xcode_info)
 * [Objective-C](ObjectiveC_info)
 ## 같이보기
-* [Git](https://github.com/devyhan93/Git/wiki)
 * [MarkDown](https://github.com/devyhan93/Markdown#1마크다운markdown)
+* [Git](https://github.com/devyhan93/Git/wiki)
+
