@@ -108,7 +108,7 @@ var someCharacter: Character = "🇰🇷"
 someCharacter = "😄"
 someCharacter = "가"
 someCharacter = "A"
-// someCharacter = "하하하" // 컴파일 오류발생
+// someCharacter = "하하하" // 🙅‍♂️
 print(someCharacter)
 
 // String
@@ -116,6 +116,6 @@ var someString: String = "하하하 😄 "
 someString = someString + "웃으면 복이와요"
 print(someString)
 
-// someString = someCharacter // 컴파일 오류발생
+// someString = someCharacter // 🙅‍♂️
 ```
 
