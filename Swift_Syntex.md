@@ -11,8 +11,7 @@ someVariableName
 ```
 erson, Point, Week
 ```
-Swift는 대소문자를 구분한다
-Swift는 띄어쓰기에 민감하다
+Swift는 대소문자를 구분하며, 띄어쓰기를 다 구분한다
 
 ### 1.1.2.콘솔로그(Console Log)
 스위프트에서 콘솔로그를 남기기 위한 방법은 print()와 dump()라는 함수를 제공
