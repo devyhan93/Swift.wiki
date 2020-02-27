@@ -41,8 +41,8 @@ for i in 1..<=10 {
 
 ## 참고문헌
 * [스위프트 문법](swift_syntex)
-* [Xcode](Xcode_info)
-* [Objective-C](ObjectiveC_info)
+* ~~[Xcode](Xcode_info)~~
+* ~~[Objective-C](ObjectiveC_info)~~
 ## 같이보기
 * [MarkDown](https://github.com/devyhan93/Markdown#1마크다운markdown)
 * [Git](https://github.com/devyhan93/Git/wiki)
