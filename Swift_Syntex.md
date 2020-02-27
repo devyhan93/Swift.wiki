@@ -1,4 +1,4 @@
-# 1.스위프트(Swift) 문법🌝
+# 1.스위프트(Swift) 문법✔️
 ~~목차~~
 
 ## 1.1.네이밍 룰/콘솔로그/문자열 보간법
@@ -105,14 +105,14 @@ someDouble = 3
 ```swift
 // Character
 var someCharacter: Character = "🇰🇷"
-someCharacter = "😄"
+someCharacter = "🌝"
 someCharacter = "가"
 someCharacter = "A"
 // someCharacter = "하하하" // 🙅‍♂️
 print(someCharacter)
 
 // String
-var someString: String = "하하하 😄 "
+var someString: String = "하하하 🌝 "
 someString = someString + "웃으면 복이와요"
 print(someString)
 
