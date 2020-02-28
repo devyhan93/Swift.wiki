@@ -301,3 +301,19 @@ print(intersection) // [5, 3, 4]
 let subtracting: Set<Int> = setA.subtracting(setB)
 print(subtracting) // [2, 1]
 ```
+## 1.6.함수(function)
+함수를 선언하는 기본 형태는 `func`이다.
+```swift
+func 함수이름(매개변수1이름: 매개변수1타입, 매개변수2이름: 매개변수2타입 ...) -> 반환타입 {
+    /* 함수 구현부 */
+    return 반환값
+}
+
+// 예)
+// sum이라는 이름을 가지고 
+// a와 b라는 Int 타입의 매개변수를 가지며 
+// Int 타입의 값을 반환하는 함수
+func sum(a: Int, b: Int) -> Int {
+    return a + b
+}
+```
