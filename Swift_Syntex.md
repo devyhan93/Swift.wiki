@@ -303,6 +303,8 @@ print(subtracting) // [2, 1]
 ```
 ## 1.6.함수(function)
 함수를 선언하는 기본 형태는 `func`이다.
+
+### 1.6.1.함수의 기본 형태
 ```swift
 func 함수이름(매개변수1이름: 매개변수1타입, 매개변수2이름: 매개변수2타입 ...) -> 반환타입 {
     /* 함수 구현부 */
@@ -315,5 +317,22 @@ func 함수이름(매개변수1이름: 매개변수1타입, 매개변수2이름:
 // Int 타입의 값을 반환하는 함수
 func sum(a: Int, b: Int) -> Int {
     return a + b
+}
+```
+### 1.6.2.반환값이 없는 경우
+```swift
+func 함수이름(매개변수1이름: 매개변수1타입, 매개변수2이름: 매개변수2타입 ...) -> Void {
+    /* 함수 구현부 */
+    return
+}
+
+// 예)
+func printMyName(name: String) -> Void {
+    print(name)
+}
+
+// 반환 값이 없는 경우, 반환 타입(Void)을 생략해 줄 수 있습니다
+func printYourName(name: String) {
+    print(name)
 }
 ```
