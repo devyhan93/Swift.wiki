@@ -1,5 +1,3 @@
-# ~~목차~~
-
 ## 참고문헌
 * [스위프트 문법](swift_syntex)
 * ~~[Xcode](Xcode_info)~~
