@@ -336,3 +336,50 @@ func printYourName(name: String) {
     print(name)
 }
 ```
+### 1.6.3.매개변수가 없는 함수
+```swift
+func 함수이름() -> 반환타입 {
+    /* 함수 구현부 */
+    return 반환값
+}
+
+// 예)
+func maximumIntegerValue() -> Int {
+    return Int.max
+}
+```
+### 1.6.4.매개변수와 반환값이 없는 함수
+```swift
+func 함수이름() -> Void {
+    /* 함수 구현부 */
+    return
+}
+
+// 함수 구현이 짧은 경우
+// 가독성을 해치지 않는 범위에서
+// 줄바꿈을 하지 않고 한 줄에 표현해도 무관합니다
+func hello() -> Void { print("hello") }
+
+
+// 반환 값이 없는 경우, 반환 타입(Void)을 생략해 줄 수 있습니다
+func 함수이름() {
+    /* 함수 구현부 */
+    return
+}
+
+func bye() { print("bye") }
+```
+### 1.6.5.함수 호출
+```swift
+sum(a: 3, b: 5) // 8
+
+printMyName(name: "yagom") // yagom
+
+printYourName(name: "hana") // hana
+
+maximumIntegerValue() // Int의 최댓값
+
+hello() // hello
+
+bye() // bye
+```
