@@ -519,7 +519,7 @@ while 조건 {
 ```
 ### 1.8.3.repeat-while
 * 기존 언어의 do-while 구문과 형태/동작이 유사합니다.
-* repeat-while 구문의 기본 형태
+#### repeat-while 구문의 기본 형태
 ```swift
 repeat {
     /* 실행 구문 */
