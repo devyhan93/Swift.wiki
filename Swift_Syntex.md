@@ -499,3 +499,29 @@ default:
     /* 실행 구문 */
 }
 ```
+## 1.8.반복문
+### 1.8.1.for-in
+* 기존 언어의 for-each 구문과 유사합니다.
+* Dictionary의 경우 이터레이션 아이템으로 튜플이 들어옵니다. (하단 애플 문서의 튜플 부분 참조) 
+* for-in 구문 기본 형태
+#### for-in 구문의 기본 형태
+```swift
+for item in items {
+    /* 실행 구문 */
+}
+```
+### 1.8.2.while
+#### while 구문의 기본 형태
+```swift
+while 조건 {
+    /* 실행 구문 */
+}
+```
+### 1.8.3.repeat-while
+* 기존 언어의 do-while 구문과 형태/동작이 유사합니다.
+* repeat-while 구문의 기본 형태
+```swift
+repeat {
+    /* 실행 구문 */
+} while 조건
+```
