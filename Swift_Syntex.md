@@ -466,3 +466,36 @@ runAnother(function: greeting(friend:me:))
 runAnother(function: someFunction)
 ```
 **스위프트 전반적인 문법에서 띄어쓰기를 신경써야할 때가 많다.**
+## 1.7.조건문
+### 1.7.1.if-else
+* if만 단독으로 사용해도되고, else, else if 와 조합해서 사용 가능하다.
+* if 뒤의 조건 값에는 Bool 타입의 값만 위치해야 한다. 
+* 조건을 감싸는 소괄호는 선택사항이다.
+`if-else 구문의 기본 형태` 
+```swift
+if 조건 {
+     /* 실행 구문 */
+} else if 조건 {
+    /* 실행 구문 */
+} else {
+    /* 실행 구문 */
+}
+```
+### 1.7.2.switch
+* 스위프트의 switch 구문은 다른 언어에 비해 굉장히 강력한 힘을 발휘한다.
+* 기본적으로 사용하던 정수타입의 값만 비교하는 것이 아니라 대부분의 스위프트 기본 타입을 지원하며, 다양한 패턴과 응용이 가능하다.
+* 스위프트의 다양한 패턴은 [Swift Programming Language Reference의 패턴](https://docs.swift.org/swift-book/index.html)에서 확인할 수 있다.
+* 각각의 case 내부에는 실행가능한 코드가 반드시 위치해야 한다.
+* 매우 한정적인 값(ex. enum의 case 등)이 비교값이 아닌 한 default 구문은 반드시 작성해야 한다.
+* 명시적 break를 하지 않아도 자동으로 case마다 break 된다.
+* fallthrough 키워드를 사용하여 break를 무시할 수 있다.
+* 쉼표(,)를 사용하여 하나의 case에 여러 패턴을 명시할 수 있다.
+`switch 구문의 기본 형태`
+```swift
+switch 비교값 {
+case 패턴:
+    /* 실행 구문 */
+default:
+    /* 실행 구문 */
+}
+```
