@@ -471,7 +471,7 @@ runAnother(function: someFunction)
 * if만 단독으로 사용해도되고, else, else if 와 조합해서 사용 가능하다.
 * if 뒤의 조건 값에는 Bool 타입의 값만 위치해야 한다. 
 * 조건을 감싸는 소괄호는 선택사항이다.
-`if-else 구문의 기본 형태` 
+#### if-else 구문의 기본 형태
 ```swift
 if 조건 {
      /* 실행 구문 */
@@ -490,7 +490,7 @@ if 조건 {
 * 명시적 break를 하지 않아도 자동으로 case마다 break 된다.
 * fallthrough 키워드를 사용하여 break를 무시할 수 있다.
 * 쉼표(,)를 사용하여 하나의 case에 여러 패턴을 명시할 수 있다.
-`switch 구문의 기본 형태`
+#### switch 구문의 기본 형태
 ```swift
 switch 비교값 {
 case 패턴:
