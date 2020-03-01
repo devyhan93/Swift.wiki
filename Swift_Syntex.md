@@ -148,10 +148,10 @@ someAnyObject = 123.12    // 🙅‍♂️
 var someAny: Any = 100
 var someAnyObject: AnyObject = SomeClass()
 
-// nil을 다루는 방법은 옵셔널 파트에서..
 someAny = nil         // 🙅‍♂️
 someAnyObject = nil   // 🙅‍♂️
 ```
+#### nil을 다루는 방법은 [옵셔널](#19옵셔널optional) 파트에서 진행
 ## 1.5.컬렉션 타입(Collection Types)
 여러 값들을 묶어서 표현할 수 있는 타입으로 `Array, Dictionary, Set`이 있다.
 ### 1.5.1.Array
