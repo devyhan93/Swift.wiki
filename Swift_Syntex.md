@@ -601,12 +601,6 @@ case .none:
 case .some(let value):
     print("Value is \(value)")
 }
-
-// nil 할당 가능
-optionalValue = nil
-
-// 기존 변수처럼 사용불가 - 옵셔널과 일반 값은 다른 타입이므로 연산불가
-//optionalValue = optionalValue + 1
 ```
 ### 1.9.5.옵셔널 추출(Optional Unwrapping)
 * 옵셔널에 들어있는 값을 사용하기 위해 꺼내오는 것
@@ -641,7 +635,7 @@ if let name: String = yourName {
 
 // name 상수는 if-let 구문 내에서만 사용가능합니다
 // 상수 사용범위를 벗어났기 때문에 컴파일 오류 발생
-//printName(name)
+// printName(name)
 
 
 // ,를 사용해 한 번에 여러 옵셔널을 바인딩 할 수 있습니다
