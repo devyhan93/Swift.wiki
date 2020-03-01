@@ -608,3 +608,7 @@ optionalValue = nil
 // 기존 변수처럼 사용불가 - 옵셔널과 일반 값은 다른 타입이므로 연산불가
 //optionalValue = optionalValue + 1
 ```
+### 1.9.5.옵셔널 추출(Optional Unwrapping)
+* 옵셔널에 들어있는 값을 사용하기 위해 꺼내오는 것
+#### 옵셔널 바인딩(Optional Binding)
+#### 강제 추출(Force Unwrapping)
