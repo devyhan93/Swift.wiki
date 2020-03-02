@@ -589,12 +589,15 @@ implicitlyUnwrappedOptionalValue = nil
 ```
 ### 1.9.4.옵셔널(Optional)
 * 물음표(?)를 이용한 옵셔널
+* 선언만 하였을 경우, nil으로 자동 초기화
 * nil 할당 가능 `optionalValue = nil`
 * 기존 변수처럼 사용 불가(옵셔널과 일반 값은 다른 타입이므로 연산 불가) `optionalValue = optionalValue + 1`
 ```swift
 // Optional
 var optionalValue: Int? = 100
+var outoNil: Int?
 
+print(outoNil) // nill으로 자동으로 초기화
 switch optionalValue {
 case .none:
     print("This Optional variable is nil")
