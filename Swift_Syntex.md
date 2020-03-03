@@ -589,15 +589,12 @@ implicitlyUnwrappedOptionalValue = nil
 ```
 ### 1.9.4.옵셔널(Optional)
 * 물음표(?)를 이용한 옵셔널
-* 선언만 하였을 경우, nil으로 자동 초기화
 * nil 할당 가능 `optionalValue = nil`
 * 기존 변수처럼 사용 불가(옵셔널과 일반 값은 다른 타입이므로 연산 불가) `optionalValue = optionalValue + 1`
 ```swift
 // Optional
 var optionalValue: Int? = 100
-var outoNil: Int?
 
-print(outoNil) // nill으로 자동으로 초기화
 switch optionalValue {
 case .none:
     print("This Optional variable is nil")
@@ -674,4 +671,70 @@ yourName = nil
 
 //printName(yourName)
 // nil 값이 전달되기 때문에 런타임 오류발생
+```
+## 1.10.구조체(Structure)
+* 스위프트 대부분 타입은 구조체로 이루어져 있다.
+* 구조체는 값(value) 타입이다.
+* 타입이름은 대문자 카멜케이스를 사용하여 정의한다.
+### 1.10.1.구조체 문법
+* 구조체 정의 : "struct" 키워드 사용
+```swift
+struct 이름 {
+	/* 구현부 */
+}
+```
+#### 구조체 프로퍼티 및 메서드 구현
+```swift
+struct Sample {
+    // 가변 프로퍼티(값 변경 가능)
+    var mutableProperty: Int = 100 
+    
+    // 불변 프로퍼티(값 변경 불가능)
+    let immutableProperty: Int = 100 
+    
+    // 타입 프로퍼티(static 키워드 사용 : 타입 자체가 사용하는 프로퍼티)
+    static var typeProperty: Int = 100 
+    
+    // 인스턴스 메서드(인스턴스가 사용하는 메서드)
+    func instanceMethod() {
+        print("instance method")
+    }
+    
+    // 타입 메서드(static 키워드 사용 : 타입 자체가 사용하는 메서드)
+    static func typeMethod() {
+        print("type method")
+    }
+}
+
+```
+#### 구조체 사용
+```swift
+// 가변 인스턴스 생성
+var mutable: Sample = Sample()
+
+mutable.mutableProperty = 200
+
+// 불변 프로퍼티는 인스턴스 생성 후 수정할 수 없다
+// 컴파일 오류 발생
+//mutable.immutableProperty = 200
+
+// 불변 인스턴스
+let immutable: Sample = Sample()
+
+// 불변 인스턴스는 아무리 가변 프로퍼티라도
+// 인스턴스 생성 후에 수정할 수 없다
+// 컴파일 오류 발생
+//immutable.mutableProperty = 200
+//immutable.immutableProperty = 200
+
+
+// 타입 프로퍼티 및 메서드
+Sample.typeProperty = 300
+Sample.typeMethod() // type method
+
+// 인스턴스에서는 타입 프로퍼티나 타입 메서드를
+// 사용할 수 없다
+// 컴파일 오류 발생
+//mutable.typeProperty = 400
+//mutable.typeMethod()
 ```
