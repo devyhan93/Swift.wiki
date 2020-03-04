@@ -239,7 +239,7 @@ print(anyDictionary)
 
 // 3. 불변 Dictionary: let을 사용하여 Dictionary 선언
 let emptyDictionary: [String: String] = [:]
-let initalizedDictionary: [String: String] = ["name": "yagom", "gender": "male"]
+let initalizedDictionary: [String: String] = ["name": "yhan", "gender": "male"]
 
 // 불변 Dictionary이므로 값 변경 불가
 //emptyDictionary["key"] = "value"
@@ -370,7 +370,7 @@ func bye() { print("bye") }
 ```swift
 sum(a: 3, b: 5) // 8
 
-printMyName(name: "yagom") // yagom
+printMyName(name: "yhan") // yhan
 
 printYourName(name: "hana") // hana
 
@@ -389,12 +389,12 @@ func 함수이름(매개변수1이름: 매개변수1타입, 매개변수2이름:
     return 반환값
 }
 
-func greeting(friend: String, me: String = "yagom") {
+func greeting(friend: String, me: String = "yhan") {
     print("Hello \(friend)! I'm \(me)")
 }
 
 // 매개변수 기본값을 가지는 매개변수는 호출시 생략할 수 있다
-greeting(friend: "hana") // Hello hana! I'm yagom
+greeting(friend: "hana") // Hello hana! I'm yhan
 greeting(friend: "john", me: "eric") // Hello john! I'm Eric
 ```
 ### 1.6.7.전달인자 레이블(Argument Label)
@@ -412,7 +412,7 @@ func greeting(to friend: String, from me: String) {
 }
 
 // 함수를 호출할 때에는 전달인자 레이블을 사용해야 한다
-greeting(to: "hana", from: "yagom") // Hello hana! I'm yagom
+greeting(to: "hana", from: "yhan") // Hello hana! I'm yhan
 ```
 ### 1.6.8.가변 매개변수
 * 전달 받을 값의 개수를 알기 어려울 때 사용한다.
@@ -427,11 +427,11 @@ greeting(to: "hana", from: "yagom") // Hello hana! I'm yagom
 func sayHelloToFriends(me: String, friends: String...) -> String {
     return "Hello \(friends)! I'm \(me)!"
 }
-print(sayHelloToFriends(me: "yagom", friends: "hana", "eric", "wing"))
-// Hello ["hana", "eric", "wing"]! I'm yagom!
+print(sayHelloToFriends(me: "Chan", friends: "hana", "eric", "wing"))
+// Hello ["hana", "eric", "wing"]! I'm yhan!
 
-print(sayHelloToFriends(me: "yagom"))
-// Hello []! I'm yagom!
+print(sayHelloToFriends(me: "Chan"))
+// Hello []! I'm yhan!
 ```
 **반환값이 없는 함수, 매개변수 기본 값, 전달인자 레이블, 가변 매개변수 등 모두 섞어서 사용 가능하다.**
 ### 1.6.9.데이터 타입으로서의 함수
@@ -443,10 +443,10 @@ print(sayHelloToFriends(me: "yagom"))
 * 함수타입 사용
 ```swift
 var someFunction: (String, String) -> Void = greeting(to:from:)
-someFunction("eric", "yagom") // Hello eric! I'm yagom
+someFunction("eric", "yhan") // Hello eric! I'm yhan
 
 someFunction = greeting(friend:me:)
-someFunction("eric", "yagom") // Hello eric! I'm yagom
+someFunction("eric", "yhan") // Hello eric! I'm yhan
 
 
 // 타입이 다른 함수는 할당할 수 없습니다 - 컴파일 오류 발생
