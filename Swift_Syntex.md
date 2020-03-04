@@ -58,12 +58,10 @@ nickName = "윤효정" // 🙆‍♂️
 ```
 ## 1.3.데이터 타입(Data Type)
 Swift의 기본 데이터 타입
-```
 * Boolean
 * Int, Unit
 * Float, Double
 * Character, String
-```
 ### 1.3.1.불리언(Boolean)
 * true와 false만 가지는 타입
 * Bool 변수에 true나 false값이 아닌 0과 1도 Int형으로 구분
